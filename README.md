@@ -4,7 +4,8 @@
 
 My main interests are **hardware** and **C++**, which I'm still learning.<br>
 I like building small, native tools that make everyday things a bit nicer, on any platform.<br>
-Lately that means native macOS apps: two for the MacBook Pro Touch Bar and one that cleans up after the apps you remove.
+Lately that means native apps: two for the MacBook Pro Touch Bar, one that cleans up after the apps you remove,<br>
+and my first C++ project, a macOS-style dock and menu bar for Windows.
 
 </div>
 
@@ -32,7 +33,22 @@ can write in JSON and a small store for themes and layouts.
 <tr>
 <td width="50%" valign="top">
 
-### [Leftover](https://github.com/Moryel/leftover) <sup>new</sup>
+### [Just Better TaskBar](https://github.com/Moryel/JustBetterTaskBar) <sup>new</sup>
+A lightweight macOS-style dock and menu bar for Windows: magnification, live previews of
+minimized windows, folder stacks, tray icons and the active app's menus. One native
+executable, no runtime, around 12 MB of memory.
+
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows_11-0078D4?style=flat-square&logo=windows11&logoColor=white)
+![Stars](https://img.shields.io/github/stars/Moryel/JustBetterTaskBar?style=flat-square&color=555)
+
+</td>
+<td width="50%" valign="middle"><img src="https://raw.githubusercontent.com/Moryel/JustBetterTaskBar/main/docs/dock.png" width="100%" alt="Just Better TaskBar dock"></td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [Leftover](https://github.com/Moryel/leftover)
 Uninstall Mac apps together with the caches, preferences and login items they leave behind.
 Shows why each file belongs to the app, moves only what you pick to the Trash, and every
 step can be undone.
