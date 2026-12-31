@@ -2,7 +2,8 @@
 <a href="https://github.com/Moryel/glass-bar"><img src="https://raw.githubusercontent.com/Moryel/glass-bar/main/design/app_icon.png" width="72" alt="GlassBar"></a>&nbsp;
 <a href="https://github.com/Moryel/leftover"><img src="https://raw.githubusercontent.com/Moryel/leftover/main/images/logo.png" width="72" alt="Leftover"></a>&nbsp;
 <a href="https://github.com/Moryel/spotiw"><img src="https://raw.githubusercontent.com/Moryel/spotiw/main/images/logo.png" width="72" alt="Spotiw"></a>&nbsp;
-<a href="https://github.com/Moryel/JustBetterTaskBar"><img src="https://raw.githubusercontent.com/Moryel/JustBetterTaskBar/main/docs/icon.png" width="72" alt="Just Better TaskBar"></a>
+<a href="https://github.com/Moryel/JustBetterTaskBar"><img src="https://raw.githubusercontent.com/Moryel/JustBetterTaskBar/main/docs/icon.png" width="72" alt="Just Better TaskBar"></a>&nbsp;
+<a href="https://github.com/Moryel/raytopus-studio"><img src="https://raw.githubusercontent.com/Moryel/raytopus-studio/main/images/logo.png" width="72" alt="Raytopus Studio"></a>
 </p>
 
 ### Hi, I'm Yüksel
@@ -34,6 +35,14 @@ Spotify on the Touch Bar: album art, playback controls and a sound bar tinted wi
 
 ## Windows
 
+### <img src="https://raw.githubusercontent.com/Moryel/raytopus-studio/main/images/logo.png" width="26" align="top" alt=""> [Raytopus Studio](https://github.com/Moryel/raytopus-studio)
+One app for the RGB lights and settings of parts from different brands. The devices sit on one canvas
+the way they sit on the desk, and effects flow across all of them. It grew out of MoodSync. Early version.
+
+[![Download](https://img.shields.io/badge/download-setup-2f81f7?style=flat-square)](https://github.com/Moryel/raytopus-studio/releases/latest) ![Windows 10/11](https://img.shields.io/badge/Windows-10%20%2F%2011-555?style=flat-square)
+
+<a href="https://github.com/Moryel/raytopus-studio"><img src="https://raw.githubusercontent.com/Moryel/raytopus-studio/main/images/studio.png" width="100%" alt="Raytopus Studio"></a>
+
 ### <img src="https://raw.githubusercontent.com/Moryel/JustBetterTaskBar/main/docs/icon.png" width="26" align="top" alt=""> [Just Better TaskBar](https://github.com/Moryel/JustBetterTaskBar)
 My first C++ project. A Mac-style dock and menu bar for Windows, with magnification, previews of
 minimized windows, folder stacks and the active app's menus. One exe, around 12 MB of memory.
@@ -44,7 +53,7 @@ minimized windows, folder stacks and the active app's menus. One exe, around 12 
 
 ## Older stuff
 
-- [MoodSync](https://github.com/Moryel/MoodSync): syncs my PC's RGB lights with whatever is on screen, through OpenRGB (Python)
+- [MoodSync](https://github.com/Moryel/MoodSync): RGB lights that follow my focus and what's on screen, through OpenRGB (Python). Raytopus Studio is where it went next
 - [Hand-Volume-Control](https://github.com/Moryel/Hand-Volume-Control): volume and play/pause with hand gestures from the webcam (Python, OpenCV, MediaPipe)
 
 ---
