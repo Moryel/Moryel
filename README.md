@@ -10,6 +10,8 @@
 
 I'm into hardware and I'm learning C++. Most of what I build are small native apps for things that bug me on my own computers. I have a MacBook Pro with a Touch Bar, so a lot of it ended up there. Lately I've been on Windows too.
 
+💬 [Join the community on Discord](https://discord.gg/fpPaKMakrS)
+
 ## Mac
 
 ### <img src="https://raw.githubusercontent.com/Moryel/glass-bar/main/design/app_icon.png" width="26" align="top" alt=""> [GlassBar](https://github.com/Moryel/glass-bar)
