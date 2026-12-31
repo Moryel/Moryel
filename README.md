@@ -10,7 +10,7 @@
 
 I'm into hardware and I'm learning C++. Most of what I build are small native apps for things that bug me on my own computers. I have a MacBook Pro with a Touch Bar, so a lot of it ended up there. Lately I've been on Windows too.
 
-💬 [Join the community on Discord](https://discord.gg/fpPaKMakrS)
+💬 [Join the community on Discord](https://discord.gg/6EbyyRP4E6)
 
 ## Mac
 
